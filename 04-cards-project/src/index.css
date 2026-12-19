@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Google Sans", sans-serif;
+  /* color: #fff; */
+}
+
+html,
+body{
+  height: 100%;
+  width: 100%;
+  background-color: 333;
+  /* color:#fff; */
+}
+
+.parent{
+  background-color: #333;
+  height: 100%;
+  width: 100%;
+  /* color: #fff; */
+  padding: 20px;
+  display: flex;
+  gap: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  /* overflow-x: hidden; */
+}
+
+.card{
+  background-color: #ddd;
+  width: 250px;
+  height: 300px;
+  border-radius: 30px;
+  border: 3px solid #333;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: #777;
+}
+
+.top{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.top img{
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  image-orientation: inherit;
+  object-fit: cover;
+}
+
+.top button{
+  width: 6rem;
+  height: 2rem;
+  margin-top: auto;
+  /* padding: 0.5rem; */
+  justify-content: center;
+  border-radius: 30px;
+  
+}
+.top span{
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
+.top svg{
+  height: 1rem;
+  width: 1rem;
+}
+
+.middle{
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 100%;
+  gap:  1rem;
+}
+
+.middle .experience{
+  display: flex;
+  gap: 0.5em;
+}
+
+.middle .experience span{
+  background-color: #999;
+  color: #333;
+  font-size: 13px;
+  font-weight: 300;
+  border-radius: 5px;
+  padding: 2px 3px;
+}
+
+.namedate{
+  display: flex;
+  gap: 1rem;
+}
+
+.namedate h5{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #666;
+  font-size: small;
+  font-weight: normal;
+}
+
+.date{
+  margin-top: auto;
+  margin-bottom: 3px;
+}
+
+.bottom{
+  display: flex;
+  justify-content: space-between;
+}
+
+.bottom span{
+  color: #666;
+  font-size: small;
+}
+
+.bottom button{
+  background-color: #333;
+  color: #fff;
+  width: 6rem;
+  height: 2rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bottom svg{
+  height: 1.3rem;
+}
